@@ -8,7 +8,7 @@ Taller de **Spring Boot + MySQL**: la aplicación lee/escribe datos desde un vol
 - Spring Boot 3.5.4 (Web + Data JPA)
 - MySQL 9.7 (en contenedor Docker)
 - Maven
-- HTML/CSS/JS vanilla (UI servida como recurso estático)
+- HTML/CSS/JS
 
 ## 📁 Estructura del proyecto
 
@@ -98,7 +98,7 @@ docker exec -it mysql-peliculas mysql -uroot -proot peliculas -e "SELECT * FROM 
 | Método | Ruta          | Descripción                          |
 |--------|---------------|---------------------------------------|
 | GET    | `/peliculas`  | Devuelve todas las películas en JSON |
-| GET    | `/`           | Interfaz web (cartelera) que consume `/peliculas` |
+| GET    | `/`           | Interfaz web que consume `/peliculas` |
 
 Ejemplo de respuesta de `/peliculas`:
 
